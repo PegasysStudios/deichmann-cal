@@ -1,0 +1,10 @@
+Board backdrops generated with Codex’s built-in ImageGen tool.
+
+Morning clouds
+A photorealistic landscape wallpaper for a family calendar touchscreen. Wide 16:9 full-bleed photograph, an open pale lavender and blush sunrise sky over distant soft cloud layers. Taken from above a quiet cloud bank. Keep the upper third very light and simple for dark readable UI text. Subtle blue-grey and dusty peach, airy realistic light, clouds soft, minimal detail. Interesting enough as a backdrop without competing with foreground UI. No people, text, interface, frame, graphics, or watermark. Edge-to-edge landscape composition that also survives a central portrait crop.
+
+Quiet coast
+A photorealistic landscape wallpaper for a family calendar touchscreen. Wide 16:9 full-bleed photograph of a quiet ocean bay at blue hour, distant coastal hills, a dark navy soft sky above, calm ocean with very subtle wave texture, cool slate blue and deep blue-green. Avoid much bright detail along the upper third so it can support a light header. Restrained coastal editorial photography, photographic depth and realism. No people, boats, text, interface, frame, graphics, or watermark. Edge-to-edge landscape that also survives a central portrait crop.
+
+Sage hills
+Create a wide 16:9 photorealistic wallpaper of muted sage green hills in mist at dawn, with open pale ivory sky filling the upper third for dark readable header text. Subtle colors, low detail, calm editorial landscape photography. Full-bleed, no buildings, people, text, branding, border, or watermark. Composition also works when center-cropped in portrait.

@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Deichmann Family",
+    "slug": "deichmann-calendar",
+    "scheme": "deichmann-calendar",
+    "version": "1.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "light",
+    "platforms": ["android", "ios", "web"],
+    "android": { "package": "com.deichmann.familycalendar" },
+    "ios": { "bundleIdentifier": "com.deichmann.familycalendar", "supportsTablet": true },
+    "web": { "bundler": "metro", "output": "single" },
+    "plugins": ["expo-router"]
+  }
+}

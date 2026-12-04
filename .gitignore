@@ -1,0 +1,8 @@
+node_modules/
+.expo/
+dist/
+/android/
+/ios/
+/modules/*/android/build/
+*.tsbuildinfo
+expo-env.d.ts
